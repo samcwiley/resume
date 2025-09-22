@@ -28,7 +28,7 @@
 %------------------
 \begin{rSection}{Experience}
 
-  \begin{rSubsection}{Centers for Disease Control and Prevention (CDC)}{Jul. 2023 - Present}{ORISE Fellow, Influenza Division Bioinformatics}{}
+  \begin{rSubsection}{Centers for Disease Control and Prevention (CDC), via STI Federal}{Jul. 2023 - Present}{Bioinformatics Engineer (formerly ORISE Fellow), Influenza Division Bioinformatics}{}
   \item Contributed to codebases and pipelines to support CDC's influenza surveillance and vaccine development
   \item Collaborated with internal and external partners to fulfill CDC's public health mission
   \item Presented on new skills and topics in bioinformatics for colleagues
@@ -106,7 +106,7 @@
   %\item Create data visualizations and dashboards to communicate trends in influenza surveillance data to scientific and policy stakeholders.
   %\item Apply bioinformatics expertise to support the analysis of influenza virus evolution, ensuring timely insights for vaccine strain selection.
 
-  \begin{rSubsection}{Zoe Anthology Open Source Contributions}{Mar. 2024 - Present}{https://cdcgov.github.io/zoe/zoe/index.html}{}
+  \begin{rSubsection}{Zoe Anthology Open Source Contributions}{Mar. 2024 - Present}{https://github.com/CDCgov/zoe}{}
   \item Contributed to open-source Rust crate for handling common bioinformatics functions and files for internal CDC pipelines and external users
   \item Created and optimized module for calculating nucleotide substitution distances including Jukes-Cantor, Felsenstein, and Tamura-Nei models
   \item Designed helper functions for checking validity of common bioinformatics file types including SAM, CIGAR, and FastQ
@@ -114,9 +114,15 @@
   \end{rSubsection}
   \pagebreak
 
-  \begin{rSubsection}{IRMA-Core: Iterative Refinement Meta-Assembler}{Oct. 2024 - Present}{Open-sourcing in progress}{}
+  \begin{rSubsection}{IRMA-Core: Iterative Refinement Meta-Assembler}{Oct. 2024 - Present}{https://github.com/CDCgov/irma-core}{}
   \item Collaborated with a team of four and stakeholders to re-write core components of the IRMA data pipeline in Rust for increased efficiency and accuracy
   \item Created standalone submodule for NGS sequence filtering and trimming, with support for primer, barcode, adapter, poly-g, and hard trimming and masking
+  \item Created standalone submodule for random, representative subsampling of FastQ and FASTA formats
+  \end{rSubsection}
+
+  \begin{rSubsection}{MIRA-NF and mira-oxide}{Apr. 2025 - Present}{https://github.com/CDCgov/MIRA-NF}{}
+  \item Contributed modules and workflow logic for Nextflow pipeline actively used for viral genome annotation and assembly
+  \item Re-factored and re-wrote pipeline elements into Rust to improve correctness and efficiency and decrease dependencies
   \end{rSubsection}
 
   \begin{rSubsection}{UDF-bioutils: Bioinformatics-Related User-Defined Functions for Cloudera Impala}{Oct. 2024 - Present}{https://github.com/CDCgov/udf-bioutils}{}
@@ -131,15 +137,15 @@
 
   \begin{rSubsection}{Visualizing Influenza Evolutionary Trajectories in Fitness Landscapes}{Sep. 2023 - Jul. 2024}{CDC Data Science Upskilling Program, 2024 Cohort}{}
   \item Collaborated with a team of four to create a data pipeline for analyzing trends between genomic, proteomic, and antigenic characteristics of influenza viral strains
-  \item Designed and created an interactive data visualization dashboard using Plotly/Dash for communicating findings with Influenza Division leadership
+  \item Designed and created an interactive data visualization dashboard using Plotly/Dash
   \item Presented on findings and results at the 2024 DSU Symposium and to Influenza Division leadership
   \item Completed four week-long bootcamps on data science, machine learning, modeling, and data visualization in Python and R
   \end{rSubsection}
 
-  \begin{rSubsection}{Computational Compost: A Simulational Approach to Compost Thermodynamics}{2018}{The University Physics Competition, Silver Medal}{}
-  \item Developed a cellular diffusion model; created a computational framework to simulate a compost pile in Python with visualizations in MatPlotLib
-  \item Worked in team to research, design and conduct simulation, and write a paper within 48 hr time limit
-  \end{rSubsection}
+  %\begin{rSubsection}{Computational Compost: A Simulational Approach to Compost Thermodynamics}{2018}{The University Physics Competition, Silver Medal}{}
+  %\item Developed a cellular diffusion model; created a computational framework to simulate a compost pile in Python with visualizations in MatPlotLib
+  %\item Worked in team to research, design and conduct simulation, and write a paper within 48 hr time limit
+  %\end{rSubsection}
   %-----------------------------------
   %\begin{rSubsection}{Neurophysics of Singing: An Application of Fitts’s Law to Vocal Pitch Regulation}{2017}{}{}
   %\item Designed and executed experiment to test brain dynamics of singing pitches
@@ -168,14 +174,14 @@
 %---------------------------------------------------
 \begin{rSection}{Skills}
   \textbf{Languages, Scripting, and Mark-up:} Rust, Python, C++, Scala, R, Perl, BASH, SQL, LaTeX \\
-  \textbf{Software/Frameworks:} MATLAB, Linux, Git, Plotly/Dash, pandas, Fusion360 \ignore { Chemdraw,}\\
+  \textbf{Software/Frameworks:} Nextflow, MATLAB, Linux, Git, Plotly/Dash, pandas, Fusion360 \ignore { Chemdraw,}\\
   \textbf{Bioinformatics:} NGS Primer Trimming, Sequence Alignment, Nucleotide Substitution Models, Proteomics \\
-  \textbf{Comp. Science:} Algorithm Development, Fuzz Testing, Unit Testing, Benchmarking, Data Analytics \\
-  \textbf{Physics:} Computational Methods, Linear/Nonlinear Oscillations, Reaction-Diffusion Mechanisms\ignore{Quantum State Vectors, Operators, Differential Equations, Neurophysics}\\
-  \textbf{Equipment/Tools:} Electronics/Circuits, Microelectrode, Optical Mapping,\ignore{Soldering, 3D printing,} Wood shop tools\\
+  \textbf{Comp. Science:} Algorithm Development, Fuzz Testing, Unit Testing, Regression Testing, Benchmarking, Data Analytics \\
+  %\textbf{Physics:} Computational Methods, Linear/Nonlinear Oscillations, Reaction-Diffusion Mechanisms\ignore{Quantum State Vectors, Operators, Differential Equations, Neurophysics}\\
+  %\textbf{Equipment/Tools:} Electronics/Circuits, Microelectrode, Optical Mapping,\ignore{Soldering, 3D printing,} Wood shop tools\\
   %\textbf{Hardware:} Raspberry Pi, Arduino, Breadboard\\
   %\textbf{CAD:} Solidworks, Fusion 360, Inkscape, GIMP, OMAX\\
-  \textbf{Chemistry:} Computational Methods, Density Functional Theory, Molecular Dynamics \ignore{, Lab Equipment, Enzyme Kinetics and Catalysis, Protein Analysis}
+  %\textbf{Chemistry:} Computational Methods, Density Functional Theory, Molecular Dynamics \ignore{, Lab Equipment, Enzyme Kinetics and Catalysis, Protein Analysis}
   %\textbf{Music:} Voice, Bagpipes, Mandolin, other instruments, composition, teaching lessons
 \end{rSection}
 %-------------------------------------
